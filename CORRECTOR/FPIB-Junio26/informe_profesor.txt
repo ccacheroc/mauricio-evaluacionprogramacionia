@@ -1,0 +1,29 @@
+Informe de Corrección - Identificador: FPIB-Junio26
+------------------------------------------------------------
+ 1. __main__.Ej1_TestFastQ.test_Ej1_T01_basico_A                 Esperado: {'A': 40.0}	Recibido: {'A': 40.0, 'T': None, 'C': None, 'G': None}	Resultado: OK
+ 2. __main__.Ej1_TestFastQ.test_Ej1_T02_basico_T                 Esperado: {'A': None, 'T': 39.0, 'C': None, 'G': None}	Recibido: {'A': None, 'T': 39.0, 'C': None, 'G': None}	Resultado: OK
+ 3. __main__.Ej1_TestFastQ.test_Ej1_T03_mezcla_bases             Esperado: {'A': 40.0, 'T': 0.0, 'C': 40.0, 'G': 0.0}	Recibido: {'A': 40.0, 'T': 0.0, 'C': 40.0, 'G': 0.0}	Resultado: OK
+ 4. __main__.Ej1_TestFastQ.test_Ej1_T04_acumulacion_lecturas     Esperado: {'A': 20.0}	Recibido: {'A': 20.0, 'T': None, 'C': None, 'G': None}	Resultado: OK
+ 5. __main__.Ej1_TestFastQ.test_Ej1_T05_bases_invalidas_N        Esperado: {'A': 40.0, 'T': 40.0, 'G': 0.0}	Recibido: {'A': 40.0, 'T': 40.0, 'C': None, 'G': 0.0}	Resultado: OK
+ 6. __main__.Ej1_TestFastQ.test_Ej1_T06_desajuste_longitud       Esperado: {'A': None, 'C': 41.0}	Recibido: {'A': None, 'T': None, 'C': 41.0, 'G': None}	Resultado: OK
+ 7. __main__.Ej1_TestFastQ.test_Ej1_T07_fichero_vacio            Esperado: Diccionario con ausencias	Recibido: {'A': None, 'T': None, 'C': None, 'G': None}	Resultado: OK
+ 8. __main__.Ej1_TestFastQ.test_Ej1_T08_independencia            Esperado: res1={'A': 40.0, 'G': None}, res2={'G': 0.0, 'A': None}	Recibido: res1={'A': 40.0, 'T': None, 'C': None, 'G': None}, res2={'A': None, 'T': None, 'C': None, 'G': 0.0}	Resultado: OK
+ 9. __main__.Ej1_TestFastQ.test_Ej1_T09_fichero_inexistente      Esperado: {'A': None, 'T': None, 'C': None, 'G': None}	Recibido: {'A': None, 'T': None, 'C': None, 'G': None}	Resultado: OK
+10. __main__.Ej1_TestFastQ.test_Ej1_T10_fichero_mal_formado      Esperado: {'A': None}	Recibido: {'A': None, 'T': None, 'C': None, 'G': None}	Resultado: OK
+11. __main__.Ej1_TestFastQ.test_Ej1_T11_una_sola_base            Esperado: {'A': 40.0}	Recibido: {'A': 40.0, 'T': None, 'C': None, 'G': None}	Resultado: OK
+12. __main__.Ej1_TestFastQ.test_Ej1_T12_formato_salida_dict      Esperado: {'A': 40.0, 'T': None, 'C': None, 'G': None}	Recibido: {'A': 40.0, 'T': None, 'C': None, 'G': None}	Resultado: OK
+13. __main__.Ej1_TestFastQ.test_Ej1_T13_redondeo_precision       Esperado: {'A': 26.67}	Recibido: {'A': 26.67, 'T': None, 'C': None, 'G': None}	Resultado: OK
+14. __main__.Ej2_TestMasa.test_Ej2_T13_basico_NH3                Esperado: 17.03	Recibido: 17.03	Resultado: OK
+15. __main__.Ej2_TestMasa.test_Ej2_T14_basico_C6H10O5            Esperado: 162.14	Recibido: 162.14	Resultado: OK
+16. __main__.Ej2_TestMasa.test_Ej2_T15_un_solo_atomo             Esperado: 16.0	Recibido: 16.0	Resultado: OK
+17. __main__.Ej2_TestMasa.test_Ej2_T16_atomos_dos_caracteres     Esperado: 101.82	Recibido: 101.82	Resultado: OK
+18. __main__.Ej2_TestMasa.test_Ej2_T17_redondeo_precision        Esperado: 3.02	Recibido: 3.02	Resultado: OK
+19. __main__.Ej2_TestMasa.test_Ej2_T18_independencia_llamadas    Esperado: (2.02, 32.0)	Recibido: (2.02, 32.0)	Resultado: OK
+20. __main__.Ej2_TestMasa.test_Ej2_T19_molecula_extensa          Esperado: 180.15	Recibido: 180.15	Resultado: OK
+21. __main__.Ej2_TestMasa.test_Ej2_T20_error_repetido            Esperado: -1	Recibido: -1	Resultado: OK
+22. __main__.Ej2_TestMasa.test_Ej2_T21_error_desconocido         Esperado: -2	Recibido: -2	Resultado: OK
+23. __main__.Ej2_TestMasa.test_Ej2_T22_error_formato_sin_guiones Esperado: -3	Recibido: -3	Resultado: OK
+24. __main__.Ej2_TestMasa.test_Ej2_T23_error_formato_caracter_invalido Esperado: -3	Recibido: -3	Resultado: OK
+25. __main__.Ej2_TestMasa.test_Ej2_T24_error_formato_guion_final Esperado: -3	Recibido: -3	Resultado: OK
+------------------------------------------------------------
+NOTA TOTAL: 10.00 / 10.00
